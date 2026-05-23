@@ -1,0 +1,6 @@
+curl -fsSL https://get.docker.com -o get-docker.sh
+sh get-docker.sh
+curl -fsSL https://test.docker.com -o test-docker.sh
+sh test-docker.sh
+sh install.sh
+make shellcheck
